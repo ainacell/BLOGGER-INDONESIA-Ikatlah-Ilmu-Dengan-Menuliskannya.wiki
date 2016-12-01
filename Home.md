@@ -1,0 +1,2 @@
+Welcome to the BLOGGER-INDONESIA-Ikatlah-Ilmu-Dengan-Menuliskannya wiki!
+**[BLOGGER INDONESIA: Ikatlah Ilmu Dengan Menuliskannya](http://noeylab.blogspot.com/2016/12/blogger-indonesiaikatlah-ilmu-dengan-menulisnya.html)**.
